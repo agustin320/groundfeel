@@ -111,7 +111,11 @@
     "ep_err_umbral": "The maximum must be greater than the minimum.",
     "ep_err_curva": "The curve needs 2 to 8 points, left to right, between 0 and 1.",
     "ep_err_hz": "The rate must be above 0 and at most 12.5 Hz.",
-    "ep_err_opcion": "Invalid option."
+    "ep_err_opcion": "Invalid option.",
+    "ve_auto": "Engine hum in flight",
+    "ve_auto_auto": "Auto (fades when thrust is steady)",
+    "ve_auto_siempre": "Always",
+    "ve_auto_nunca": "Never"
   },
   "efectos": {
     "rodaje": "ground roll",

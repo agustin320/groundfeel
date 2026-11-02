@@ -111,7 +111,11 @@
     "ep_err_umbral": "Le maximum doit être supérieur au minimum.",
     "ep_err_curva": "La courbe doit avoir de 2 à 8 points, de gauche à droite, entre 0 et 1.",
     "ep_err_hz": "La cadence doit être supérieure à 0 et d'au plus 12,5 Hz.",
-    "ep_err_opcion": "Option non valide."
+    "ep_err_opcion": "Option non valide.",
+    "ve_auto": "Vrombissement moteur en vol",
+    "ve_auto_auto": "Auto (s'estompe à poussée stable)",
+    "ve_auto_siempre": "Toujours",
+    "ve_auto_nunca": "Jamais"
   },
   "efectos": {
     "rodaje": "roulage",

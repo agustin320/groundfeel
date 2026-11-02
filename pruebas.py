@@ -407,4 +407,7 @@ caso("grabar y reproducir", cab["avion"] == "Prueba 737" and len(frames) == 80 a
 import pruebas_v2  # noqa: E402
 
 pruebas_v2.correr_todo(caso, correr, BASE, CFG)
+import pruebas_171  # noqa: E402
+
+pruebas_171.correr_todo(caso, correr, BASE, CFG)
 print("\nTodas las pruebas pasaron.")

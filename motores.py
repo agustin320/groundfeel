@@ -51,7 +51,11 @@ class Motor:
             for i in ([indice] if indice is not None else self.indices):
                 if self.ultimo.get(i) == v:
                     continue
-                self.dev.write(trama(self.pieza, i, v, self.largo))
+                # Reason: hidapi no lanza cuando la escritura falla, devuelve -1. Después de un flasheo de firmware (o
+                # de desenchufar y enchufar) el handle viejo queda muerto y todo se perdía en silencio, sin reabrir.
+                if self.dev.write(trama(self.pieza, i, v, self.largo)) < 0:
+                    self.ultimo.clear()
+                    raise OSError(f"no llegó la escritura al {self.nombre}")
                 self.ultimo[i] = v
 
     def apagar(self) -> None:

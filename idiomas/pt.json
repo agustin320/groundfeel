@@ -111,7 +111,11 @@
     "ep_err_umbral": "O máximo deve ser maior que o mínimo.",
     "ep_err_curva": "A curva precisa de 2 a 8 pontos, da esquerda para a direita, entre 0 e 1.",
     "ep_err_hz": "O ritmo deve ser maior que 0 e no máximo 12,5 Hz.",
-    "ep_err_opcion": "Opção inválida."
+    "ep_err_opcion": "Opção inválida.",
+    "ve_auto": "Zumbido do motor em voo",
+    "ve_auto_auto": "Auto (some com o empuxo estável)",
+    "ve_auto_siempre": "Sempre",
+    "ve_auto_nunca": "Nunca"
   },
   "efectos": {
     "rodaje": "rolagem no solo",

@@ -111,7 +111,11 @@
     "ep_err_umbral": "最大值必须大于最小值。",
     "ep_err_curva": "曲线需要 2 到 8 个点，从左到右，取值 0 到 1。",
     "ep_err_hz": "频率必须大于 0 且不超过 12.5 Hz。",
-    "ep_err_opcion": "无效选项。"
+    "ep_err_opcion": "无效选项。",
+    "ve_auto": "飞行中的发动机嗡鸣",
+    "ve_auto_auto": "自动（推力稳定时渐弱）",
+    "ve_auto_siempre": "始终",
+    "ve_auto_nunca": "从不"
   },
   "efectos": {
     "rodaje": "地面滑行",

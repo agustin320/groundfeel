@@ -214,7 +214,7 @@ A paso de hombre casi no se siente nada. El rodaje se vuelve más fuerte y más 
 
 | Qué pasa | Qué se siente | Dónde |
 |---|---|---|
-| Vuelo estable | Un zumbido de motor suave que sigue a la potencia | Throttle |
+| Vuelo estable | Un zumbido de motor suave que sigue a la potencia. En **Auto** (de fábrica) se desvanece después de unos 15 s con el empuje estable y vuelve en cuanto el empuje cambia: el inicio del descenso, una ida al aire. Ver [La ventana Efectos](#la-ventana-efectos) | Throttle |
 | Turbulencia | Sacudones que siguen a los golpes verticales reales | Sólo joystick, si destildás "El joystick vibra sólo en tierra" (al throttle nunca llega) |
 | Cerca de la pérdida / aviso de pérdida | Buffet | Throttle (y joystick si no está en "sólo en tierra") |
 | Por encima de la velocidad máxima (barber pole) | Una vibración que crece con el exceso | Throttle (y joystick si no está en "sólo en tierra") |
@@ -341,7 +341,11 @@ La línea gris de abajo te recuerda apagar la vibración de SimAppPro. **Efectos
 Tiene tres pestañas:
 
 - **Efectos:** una fila por efecto incorporado con su **intensidad** (0 a 200 %), a dónde se **envía** (Ambos,
-  Joystick, Throttle o Apagado) y una barra en vivo. Los cambios se aplican en menos de 2 segundos.
+  Joystick, Throttle o Apagado) y una barra en vivo. Los cambios se aplican en menos de 2 segundos. Abajo,
+  **Zumbido del motor en vuelo**: **Auto** (de fábrica) deja que el zumbido se desvanezca cuando el empuje lleva unos
+  15 segundos estable y lo trae de vuelta apenas el empuje cambia, así el crucero no es un zumbido constante;
+  **Siempre** lo deja prendido (como antes de la 1.7.1); **Nunca** lo apaga en vuelo. En tierra no cambia nada, y los
+  avisos (toque, tren, frenos aerodinámicos, turbulencia, sobrevelocidad, pérdida) nunca se callan.
 - **Monitor en vivo:** lo que recibió cada motor en los últimos 10 segundos y todas las variables del simulador que la
   app está leyendo.
 - **Mis efectos:** armá tu propio efecto.
@@ -414,7 +418,7 @@ Revisá en este orden:
 1. **¿La app está abierta?** Buscá el ícono en la bandeja. Si no está, abrí **Groundfeel** desde el menú Inicio.
 2. **Abrí Ajustes → Estado.**
    - "Esperando al simulador" → ver [No detecta el simulador](#no-detecta-el-simulador).
-   - "Dispositivos: ninguno encontrado" en rojo → revisá los cables USB. La app vuelve a buscar los dispositivos cada 10 segundos, así que no hace falta reiniciarla.
+   - "Dispositivos: ninguno encontrado" en rojo → revisá los cables USB. La app vuelve a buscar los dispositivos cada 10 segundos, así que no hace falta reiniciarla. Lo mismo pasa si desenchufás un equipo o le actualizás el firmware desde SimAppPro: desde la 1.7.1 la app se da cuenta de que sus escrituras dejaron de llegar y lo vuelve a abrir sola.
    - "(en pausa)" en naranja → destildá **Pausar la vibración**.
 3. **¿El simulador está en pausa?** Con MSFS en pausa no vibra nada.
 4. **¿Estás en el aire y sólo mirás el joystick?** Por defecto el joystick vibra sólo en tierra. Destildá **El joystick vibra sólo en tierra** si lo querés también en vuelo.

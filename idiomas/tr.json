@@ -111,7 +111,11 @@
     "ep_err_umbral": "En yüksek değer en düşükten büyük olmalı.",
     "ep_err_curva": "Eğri 0 ile 1 arasında, soldan sağa 2 ila 8 nokta gerektirir.",
     "ep_err_hz": "Hız 0'dan büyük ve en fazla 12,5 Hz olmalı.",
-    "ep_err_opcion": "Geçersiz seçenek."
+    "ep_err_opcion": "Geçersiz seçenek.",
+    "ve_auto": "Uçuşta motor uğultusu",
+    "ve_auto_auto": "Otomatik (itki sabitken söner)",
+    "ve_auto_siempre": "Her zaman",
+    "ve_auto_nunca": "Asla"
   },
   "efectos": {
     "rodaje": "yer hareketi",

@@ -111,7 +111,11 @@
     "ep_err_umbral": "最大値は最小値より大きくしてください。",
     "ep_err_curva": "カーブには 0 から 1 の範囲で左から右に 2〜8 点が必要です。",
     "ep_err_hz": "周期は 0 より大きく 12.5 Hz 以下にしてください。",
-    "ep_err_opcion": "無効な選択です。"
+    "ep_err_opcion": "無効な選択です。",
+    "ve_auto": "飛行中のエンジンのうなり",
+    "ve_auto_auto": "自動（推力が安定すると弱まる）",
+    "ve_auto_siempre": "常に",
+    "ve_auto_nunca": "なし"
   },
   "efectos": {
     "rodaje": "地上走行",

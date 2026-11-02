@@ -7,6 +7,7 @@ from __future__ import annotations
 import math
 import random
 
+from continuos import Continuos
 from efectos_propios import Evaluador
 from efectos_propios import cargar as cargar_propios
 from rodaje_fisico import RodajeFisico
@@ -21,6 +22,8 @@ RIPIO_TIERRA = {12, 14, 21, 22}
 
 EFECTOS = ("rodadura", "rodaje", "sacudones", "aterrizaje", "tren", "flaps", "speedbrake", "motores", "reversa",
            "frenos", "aceleracion", "derrape", "perdida", "sobrevelocidad")
+# Qué motores siente cada palanca (izquierda, derecha) según cuántos tiene el avión.
+GRUPOS = {1: ((1,), (1,)), 2: ((1,), (2,)), 3: ((1, 2), (2, 3)), 4: ((1, 2), (3, 4))}
 
 
 def _clamp(x: float, lo: float = 0.0, hi: float = 1.0) -> float:
@@ -43,6 +46,7 @@ class Efectos:
         self.gs_suave = 0.0
         self.fase_pulsado = 0.0
         self.rodaje_fis = RodajeFisico(cfg["rodaje_fisico"])
+        self.continuos = Continuos()
         self.sd_acum, self.t_fin_toque = 0.0, -99.0
         self.salida_prev = {"joystick": 0, "throttle_1": 0, "throttle_2": 0}
         self.prendido = {"joystick": False, "throttle_1": False, "throttle_2": False}
@@ -308,8 +312,13 @@ class Efectos:
         """
         n_mot = min(4, max(1, int(d.get("NUMBER OF ENGINES", 2))))
         mot = {n: self._motor(d, n, t, dt) for n in range(1, n_mot + 1)}
-        grupos = {1: ((1,), (1,)), 2: ((1,), (2,)), 3: ((1, 2), (2, 3)), 4: ((1, 2), (3, 4))}[n_mot]
-        return tuple((max(mot[n][0] for n in g), max(mot[n][1] for n in g)) for g in grupos)  # type: ignore[return-value]
+        # Efectos continuos en vuelo (modo auto): el zumbido de cada palanca se calla si su empuje no cambia.
+        en_tierra, c = bool(d.get("SIM ON GROUND")), self.cfg.get("auto_continuos", {})
+        res = []
+        for k, g in enumerate(GRUPOS[n_mot], start=1):
+            f = self.continuos.factor(k, max(self._potencia(d, n) for n in g), en_tierra, t, c)
+            res.append((max(mot[n][0] for n in g) * f, max(mot[n][1] for n in g)))
+        return tuple(res)  # type: ignore[return-value]
 
     def _frenos(self, d: dict, t: float, dt: float) -> float:
         """Frenado dinámico: golpe inicial (cabeceo), pulsos del antibloqueo, temblor que se hace más lento al perder

@@ -111,7 +111,11 @@
     "ep_err_umbral": "Giá trị tối đa phải lớn hơn tối thiểu.",
     "ep_err_curva": "Đường cong cần 2 đến 8 điểm, từ trái sang phải, trong khoảng 0 đến 1.",
     "ep_err_hz": "Tần số phải lớn hơn 0 và tối đa 12,5 Hz.",
-    "ep_err_opcion": "Lựa chọn không hợp lệ."
+    "ep_err_opcion": "Lựa chọn không hợp lệ.",
+    "ve_auto": "Tiếng ù động cơ khi bay",
+    "ve_auto_auto": "Tự động (tắt dần khi lực đẩy ổn định)",
+    "ve_auto_siempre": "Luôn luôn",
+    "ve_auto_nunca": "Không bao giờ"
   },
   "efectos": {
     "rodaje": "lăn bánh",

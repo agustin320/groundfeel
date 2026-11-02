@@ -111,7 +111,11 @@
     "ep_err_umbral": "Maksimum harus lebih besar dari minimum.",
     "ep_err_curva": "Kurva perlu 2 sampai 8 titik, dari kiri ke kanan, antara 0 dan 1.",
     "ep_err_hz": "Laju harus di atas 0 dan paling tinggi 12,5 Hz.",
-    "ep_err_opcion": "Opsi tidak valid."
+    "ep_err_opcion": "Opsi tidak valid.",
+    "ve_auto": "Dengung mesin saat terbang",
+    "ve_auto_auto": "Otomatis (memudar saat daya dorong stabil)",
+    "ve_auto_siempre": "Selalu",
+    "ve_auto_nunca": "Tidak pernah"
   },
   "efectos": {
     "rodaje": "taxi di darat",

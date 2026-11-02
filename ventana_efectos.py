@@ -15,6 +15,7 @@ from tkinter import filedialog, messagebox, ttk
 
 import grabador
 import i18n
+from continuos import MODOS as MODOS_CONTINUOS
 from efectos import EFECTOS
 from efectos_propios import (DISPAROS, F_MAX_HZ, FORMAS, MEZCLAS, PLANTILLAS, RUTEOS, EfectoPropio, serie_prueba,
                              valores_de_grabacion, vista_previa)
@@ -79,6 +80,16 @@ class VentanaEfectos:
             barra = tk.Canvas(p, width=90, height=10, bg=FONDO, highlightthickness=1, highlightbackground=GRILLA)
             barra.grid(row=fila, column=4, padx=6)
             self._barras[e] = barra
+        # Zumbido del motor en vuelo: auto (se calla con el empuje quieto) / siempre / nunca. Ver continuos.py.
+        fila = len(EFECTOS) + 1
+        ttk.Separator(p).grid(row=fila, column=0, columnspan=5, sticky="ew", pady=(8, 6))
+        ttk.Label(p, text=t("ve_auto")).grid(row=fila + 1, column=0, columnspan=2, sticky="w", padx=4)
+        cb = ttk.Combobox(p, values=[t("ve_auto_" + m) for m in MODOS_CONTINUOS], state="readonly", width=24)
+        modo = self.cfg.datos.get("auto_continuos", {}).get("modo", "auto")
+        cb.current(MODOS_CONTINUOS.index(modo) if modo in MODOS_CONTINUOS else 0)
+        cb.grid(row=fila + 1, column=2, columnspan=3, sticky="w", padx=4)
+        cb.bind("<<ComboboxSelected>>",
+                lambda _e: self.cfg.guardar("auto_continuos", "modo", valor=MODOS_CONTINUOS[cb.current()]))
 
     # ================================================================== pestaña Monitor
     def _armar_monitor(self) -> None:

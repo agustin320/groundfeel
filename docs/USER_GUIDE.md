@@ -212,7 +212,7 @@ At walking pace you barely feel anything. The ground roll gets stronger and quic
 
 | What happens | What you feel | Where |
 |---|---|---|
-| Steady flight | A soft engine hum that follows power | Throttle |
+| Steady flight | A soft engine hum that follows power. In **Auto** (default) it fades out after about 15 s of steady thrust and comes back the moment thrust changes — top of descent, a go-around. See [The Effects window](#the-effects-window) | Throttle |
 | Turbulence | Bumps that follow the real vertical jolts | Joystick only, if "Joystick vibrates on the ground only" is unticked (it is never sent to the throttle) |
 | Approaching a stall / stall warning | Buffet | Throttle (and joystick if not ground-only) |
 | Above the maximum speed (barber pole) | A vibration that grows with the excess | Throttle (and joystick if not ground-only) |
@@ -339,7 +339,11 @@ The gray line at the bottom reminds you to turn off SimAppPro's vibration. **Eff
 Three tabs:
 
 - **Effects:** one row per built-in effect with its **intensity** (0–200 %), where it's **sent** (Both, Joystick,
-  Throttle or Off) and a live bar. Changes apply within 2 seconds.
+  Throttle or Off) and a live bar. Changes apply within 2 seconds. At the bottom, **Engine hum in flight**:
+  **Auto** (default) lets the hum fade out once thrust has been steady for about 15 seconds and brings it back as
+  soon as thrust changes, so cruise isn't a constant buzz; **Always** keeps it on (as before 1.7.1); **Never** turns it
+  off in flight. On the ground nothing changes, and warnings (touchdown, gear, speedbrakes, turbulence, overspeed,
+  stall) are never muted.
 - **Live monitor:** what each motor received in the last 10 seconds, and every simulator variable the app is reading.
 - **My effects:** build your own effect.
   1. Pick a **Source** — a simulator variable from the list, or type an L:Var (`L:NAME`) and its **Unit**.
@@ -410,7 +414,7 @@ Check in this order:
 1. **Is the app running?** Look for the icon in the tray. If it's not there, open **Groundfeel** from the Start menu.
 2. **Open Settings → Status.**
    - "Waiting for the simulator" → see [It doesn't detect the simulator](#it-doesnt-detect-the-simulator).
-   - "Devices: none found" in red → check the USB cables. The app looks for the devices again every 10 seconds, so you don't need to restart it.
+   - "Devices: none found" in red → check the USB cables. The app looks for the devices again every 10 seconds, so you don't need to restart it. The same happens after unplugging a device or updating its firmware in SimAppPro: from 1.7.1 the app notices that its writes stopped arriving and reopens the device by itself.
    - "(paused)" in orange → untick **Pause vibration**.
 3. **Is the simulator paused?** Nothing vibrates while MSFS is paused.
 4. **Are you in the air with only the joystick?** By default the joystick only vibrates on the ground. Untick **Joystick vibrates on the ground only** if you want it in flight.

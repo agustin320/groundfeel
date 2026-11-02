@@ -1,5 +1,26 @@
 # Changelog / Registro de cambios
 
+## 1.7.1
+
+**English**
+- **Engine hum in flight: Auto.** A constant buzz stops being felt and hides the cues that matter, and real thrust
+  levers don't vibrate in cruise. Now, in the air, the engine hum fades out after about 15 seconds of steady thrust and
+  comes back the moment thrust changes (top of descent, go-around). Warnings are never muted and nothing changes on
+  the ground. Effects window → **Engine hum in flight**: Auto (default), Always (the old behavior) or Never.
+- **Devices come back by themselves** after a firmware update or unplug/replug. A dead USB handle used to swallow
+  every write without an error, so nothing vibrated until the app was restarted; now the app notices and reopens the
+  device within 10 seconds.
+
+**Español**
+- **Zumbido del motor en vuelo: Auto.** Una vibración constante deja de sentirse y tapa los avisos que importan, y en
+  un avión real las palancas no vibran en crucero. Ahora, en el aire, el zumbido del motor se desvanece después de unos
+  15 segundos con el empuje estable y vuelve apenas cambia el empuje (inicio del descenso, ida al aire). Los avisos
+  nunca se callan y en tierra no cambia nada. Ventana Efectos → **Zumbido del motor en vuelo**: Auto (de fábrica),
+  Siempre (como antes) o Nunca.
+- **Los equipos vuelven solos** después de actualizarles el firmware o de desenchufarlos y enchufarlos. Una conexión
+  USB muerta se tragaba todas las escrituras sin dar error, y no vibraba nada hasta reiniciar la app; ahora la app se
+  da cuenta y vuelve a abrir el equipo en menos de 10 segundos.
+
 ## 1.7.0
 
 **English**

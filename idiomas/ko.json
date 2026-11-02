@@ -111,7 +111,11 @@
     "ep_err_umbral": "최대값은 최소값보다 커야 합니다.",
     "ep_err_curva": "곡선에는 0과 1 사이, 왼쪽에서 오른쪽으로 2~8개의 점이 필요합니다.",
     "ep_err_hz": "주기는 0보다 크고 12.5 Hz 이하여야 합니다.",
-    "ep_err_opcion": "잘못된 옵션입니다."
+    "ep_err_opcion": "잘못된 옵션입니다.",
+    "ve_auto": "비행 중 엔진 울림",
+    "ve_auto_auto": "자동 (추력이 안정되면 서서히 꺼짐)",
+    "ve_auto_siempre": "항상",
+    "ve_auto_nunca": "안 함"
   },
   "efectos": {
     "rodaje": "지상 주행",

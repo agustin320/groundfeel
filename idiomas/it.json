@@ -111,7 +111,11 @@
     "ep_err_umbral": "Il massimo deve essere maggiore del minimo.",
     "ep_err_curva": "La curva richiede da 2 a 8 punti, da sinistra a destra, tra 0 e 1.",
     "ep_err_hz": "Il ritmo deve essere maggiore di 0 e al massimo 12,5 Hz.",
-    "ep_err_opcion": "Opzione non valida."
+    "ep_err_opcion": "Opzione non valida.",
+    "ve_auto": "Ronzio del motore in volo",
+    "ve_auto_auto": "Auto (si spegne con spinta stabile)",
+    "ve_auto_siempre": "Sempre",
+    "ve_auto_nunca": "Mai"
   },
   "efectos": {
     "rodaje": "rullaggio",

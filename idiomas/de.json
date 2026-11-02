@@ -111,7 +111,11 @@
     "ep_err_umbral": "Das Maximum muss größer als das Minimum sein.",
     "ep_err_curva": "Die Kurve braucht 2 bis 8 Punkte, von links nach rechts, zwischen 0 und 1.",
     "ep_err_hz": "Die Rate muss größer als 0 und höchstens 12,5 Hz sein.",
-    "ep_err_opcion": "Ungültige Option."
+    "ep_err_opcion": "Ungültige Option.",
+    "ve_auto": "Triebwerksbrummen im Flug",
+    "ve_auto_auto": "Auto (verstummt bei konstantem Schub)",
+    "ve_auto_siempre": "Immer",
+    "ve_auto_nunca": "Nie"
   },
   "efectos": {
     "rodaje": "Rollen am Boden",
